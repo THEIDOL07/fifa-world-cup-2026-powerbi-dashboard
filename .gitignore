@@ -1,0 +1,9 @@
+# Power BI
+*.pbix.bak
+.pbi/
+*.pbi*
+# OS
+.DS_Store
+Thumbs.db
+# Raw data (add back only if the licence allows)
+*.csv
