@@ -16,7 +16,6 @@ An interactive 5-page Power BI report analysing the FIFA World Cup 2026: **104 m
 | **4. Match Analytics** | Goals by minute, result types, home/draw/away split, biggest wins, winners vs losers (shots, corners), xG vs goals per match |
 | **5. Insights** | Champions Spain, individual award winners and key findings |
  
-Screenshots of every page are in the [`images/`](images) folder.
  
 ## Key findings
  
