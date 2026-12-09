@@ -2,7 +2,7 @@
  
 An interactive 5-page Power BI report analysing the FIFA World Cup 2026: **104 matches, 308 goals, 48 teams**. It covers team, player and match analytics and finishes with a tournament insights page.
  
-> Built by **Habeeb** | [LinkedIn](ADD-YOUR-LINKEDIN-URL) | Tools: Power BI, Power Query, DAX
+> Built by **Habeeb** | [LinkedIn](https://github.com/THEIDOL07) | Tools: Power BI, Power Query, DAX
  
 ![Tournament Overview](<img width="1365" height="776" alt="image" src="https://github.com/user-attachments/assets/8eaa8652-1b8a-4fd5-ac81-b4a7a7e25f03" />
 )
