@@ -4,7 +4,8 @@ An interactive 5-page Power BI report analysing the FIFA World Cup 2026: **104 m
  
 > Built by **Habeeb** | [LinkedIn](ADD-YOUR-LINKEDIN-URL) | Tools: Power BI, Power Query, DAX
  
-![Tournament Overview](images/01_overview.png)
+![Tournament Overview](<img width="1365" height="776" alt="image" src="https://github.com/user-attachments/assets/8eaa8652-1b8a-4fd5-ac81-b4a7a7e25f03" />
+)
  
 ## Dashboard pages
  
@@ -35,7 +36,6 @@ An interactive 5-page Power BI report analysing the FIFA World Cup 2026: **104 m
  
 The three `match_prediction_*` files (features, X, targets y) were not used. They are machine-learning inputs that duplicate `matches`.
  
-> **Data source:** ADD-THE-SOURCE-LINK-HERE. The CSV files are not included in this repository unless the source licence allows redistribution.
  
 ## Data model
  
